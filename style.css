@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+    font-family: "Arial, sans-serif";
+}
+
+div{
+    background-color: #FFFFFF;
+    max-width: 480px;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 4px 4px 7px 2px;
+}
+
+h1{
+    font-size: 24px;
+}
+
+label{
+    font-size: 14px;
+    display: block;
+}
+
+input{
+    font-size: 16px;
+    padding: 12px;
+    outline: none;
+    border-radius: 6px;
+}
+
+button{
+    background-color: 	#5540E8;
+    border: 1px solid ;
+    padding: 12px;
+
+}

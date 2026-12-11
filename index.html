@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Form Validation</title>
+
+</head>
+<body>
+    <main>
+        <div>
+            
+            <h1> Register</h1>
+            <form novalidate>
+                    <label for="email">email</label>
+                    <input id="email" name="email" type="email" aria-describedby="emailError" required>
+                    <span id="emailError" class="error"></span>
+ 
+                    <label for="username">username</label>
+                    <input id="username" type="text" name="username"  aria-describedby="usernameError"  minlength="3" required>
+                    <span id="usernameError" class="error"></span>
+
+                    <label for="pword" >password</label> 
+                    <input id="pword" type="password" name="pword" aria-describedby="passwordError"  minlength="8" required>
+                    <span id="passwordError" class="error"></span>
+
+                    <label for="confirm_pword" >confirm password</label> 
+                    <input id="confirm_pword" type="password" name="confirm_pword"  aria-describedby="confirmError" required>
+                    <span id="confirmError" class="error"></span>
+
+                    <label for="submit">Valider</label>
+                    <button id="submit" type="submit" >Create Account</button>
+                    <h2 aria-live="polite"></h2>
+            </form>
+        </div>
+    </main>
+    
+</body>
+</html>
